@@ -1,4 +1,4 @@
-# b64img（Base64转换器）食用说明
+# base64（Base64转换器）食用说明
 这个程序可以帮助你进行数据和base64编码的互相转换  
 ![预览图](https://github.com/sjc0910/b64img/raw/master/dialog.png)  
 如果上面图片不能显示，请[点击此处](https://blog.csdn.net/u012782078/article/details/106109620/)查看解决方法  
